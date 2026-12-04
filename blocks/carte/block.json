@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 2,
+	"name": "pegaselab/carte",
+	"version": "1.0.0",
+	"title": "PégaseLab trail",
+	"category": "embed",
+	"description": "Card of a trail from the PégaseLab catalogue, that visitors can play without leaving the page.",
+	"keywords": [ "pegaselab", "trail", "escape game" ],
+	"textdomain": "pegaselab",
+	"attributes": {
+		"code": { "type": "string", "default": "" },
+		"jeu": { "type": "boolean", "default": true },
+		"mode": { "type": "string", "default": "" },
+		"hauteur": { "type": "number", "default": 0 }
+	},
+	"supports": {
+		"html": false,
+		"spacing": { "margin": true }
+	},
+	"editorScript": "file:./editor.js",
+	"editorStyle": "file:./editor.css",
+	"style": "pegaselab"
+}

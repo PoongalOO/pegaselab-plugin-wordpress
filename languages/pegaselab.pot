@@ -1,0 +1,528 @@
+# Copyright (C) 2026 Poongaloo
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-04T07:35:22+00:00\n"
+"Project-Id-Version: PégaseLab 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pegaselab\n"
+"X-Domain: pegaselab\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: pegaselab.php:3
+#: includes/class-pegaselab-reglages.php:76
+#: includes/class-pegaselab-reglages.php:77
+#: includes/class-pegaselab-reglages.php:178
+msgid "PégaseLab"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: pegaselab.php:4
+msgid "https://github.com/PoongalOO/pegaselab-plugin-wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: pegaselab.php:5
+msgid "Shows the card of a PégaseLab catalogue trail in your posts and pages, and lets visitors play it without leaving your site. Shortcode [pegase code=\"27xwn\"] and a block for the block editor."
+msgstr ""
+
+#. Author of the plugin
+#: pegaselab.php:9
+msgid "Poongaloo"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:114
+msgid "This trail is not available at the moment."
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:117
+msgid "Invalid trail code: letters, digits, hyphen and underscore only, for example code=\"27xwn\"."
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:118
+msgid "This trail is not in the PégaseLab catalogue: unknown code, or trail removed from the catalogue. Only trails published in the catalogue can be embedded."
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:119
+msgid "The PégaseLab portal is not responding at the moment. The card will appear as soon as it is reachable again."
+msgstr ""
+
+#. translators: %s: trail code
+#: includes/class-pegaselab-carte.php:123
+#, php-format
+msgid "PégaseLab trail “%s” not displayed."
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:173
+msgid "Play (new tab)"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:173
+msgid "Play"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:240
+msgid "French"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:241
+msgid "Literature"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:242
+msgid "Philosophy"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:243
+msgid "Languages"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:244
+msgid "Mathematics"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:245
+msgid "Physics and chemistry"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:246
+msgid "Life and Earth sciences"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:247
+msgid "Technology"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:248
+msgid "Computer science"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:249
+msgid "History, geography and citizenship"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:250
+msgid "Arts and culture"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:251
+msgid "Information literacy"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:252
+msgid "Economics and social sciences"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:253
+msgid "Physical education"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:254
+msgid "Vocational education"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:255
+msgid "Media and information literacy"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:256
+msgid "Sustainable development"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:257
+msgctxt "subject"
+msgid "Other"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:260
+msgid "Nursery school"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:261
+msgid "Primary school"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:262
+msgid "Lower secondary school"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:263
+msgid "Upper secondary school"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:264
+msgctxt "level"
+msgid "Other"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:265
+msgid "Higher education"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:268
+msgid "Nursery (3 years)"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:269
+msgid "Nursery (4 years)"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:270
+msgid "Reception"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:271
+msgid "Year 2"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:272
+msgid "Year 3"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:273
+msgid "Year 4"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:274
+msgid "Year 5"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:275
+msgid "Year 6"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:276
+msgid "Year 7"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:277
+msgid "Year 8"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:278
+msgid "Year 9"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:279
+msgid "Year 10"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:280
+msgid "Year 11"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:281
+msgid "Year 12"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:282
+msgid "Year 13"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:283
+msgid "Post-secondary"
+msgstr ""
+
+#: includes/class-pegaselab-carte.php:284
+msgctxt "class"
+msgid "Other"
+msgstr ""
+
+#: includes/class-pegaselab-editeur.php:47
+#: blocks/carte/editor.js:97
+msgid "The PégaseLab catalogue is not responding at the moment. Please try again later."
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:89
+msgid "Settings"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:119
+msgid "Enter the portal address without a path, for example https://pegaselab.org."
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:129
+msgid "Enter a height between 300 and 2000 pixels."
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:137
+msgid "Enter a colour in the #RRGGBB format."
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:145
+msgid "Enter a number of pixels between 0 and 40."
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:162
+#: blocks/carte/editor.js:186
+msgid "In the post, below the card"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:163
+#: blocks/carte/editor.js:187
+msgid "Full screen"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:164
+#: blocks/carte/editor.js:188
+msgid "In a new tab"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:167
+msgid "Image"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:168
+msgid "Description"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:169
+msgid "Author"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:170
+msgid "Levels"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:171
+msgid "Subjects"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:172
+msgid "Licence"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:173
+msgid "QR code to open the trail in the PégaseLab app"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:174
+msgid "“See in the catalogue” link"
+msgstr ""
+
+#. translators: 1: shortcode example, 2: block name
+#: includes/class-pegaselab-reglages.php:183
+#, php-format
+msgid "In a post or a page, the shortcode %1$s or the %2$s block shows the card of a trail from the PégaseLab catalogue."
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:185
+#: blocks/carte/editor.js:118
+msgid "PégaseLab trail"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:188
+msgid "Optional settings:"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:194
+msgid "Portal"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:197
+msgid "PégaseLab portal address"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:200
+msgid "Leave empty for pegaselab.org."
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:205
+#: blocks/carte/editor.js:179
+msgid "Game"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:208
+#: includes/class-pegaselab-reglages.php:211
+#: blocks/carte/editor.js:182
+msgid "Where the trail is played"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:215
+msgid "By default; a post can choose otherwise with mode=\"…\"."
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:220
+#: blocks/carte/editor.js:193
+msgid "Game height (pixels)"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:223
+msgid "Initial height of the game in the post. It then adjusts to the content of the game."
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:228
+msgid "Card appearance"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:231
+msgid "Main colour"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:235
+msgid "Button text colour"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:239
+msgid "Corner radius (pixels)"
+msgstr ""
+
+#: includes/class-pegaselab-reglages.php:243
+#: includes/class-pegaselab-reglages.php:246
+msgid "Displayed items"
+msgstr ""
+
+#. translators: 1: CSS variable examples, 2: template path in the theme
+#: includes/class-pegaselab-reglages.php:259
+#, php-format
+msgid "To go further: redefine the CSS variables of the card (%1$s) in your theme, or copy the plugin template templates/carte.php to %2$s in your theme and edit it."
+msgstr ""
+
+#: templates/carte.php:44
+msgid "Levels:"
+msgstr ""
+
+#: templates/carte.php:47
+msgid "Author:"
+msgstr ""
+
+#: templates/carte.php:61
+msgid "Close the game"
+msgstr ""
+
+#: templates/carte.php:64
+#: blocks/carte/editor.js:61
+msgid "See in the catalogue"
+msgstr ""
+
+#: templates/carte.php:70
+msgid "Open in the PégaseLab app"
+msgstr ""
+
+#: templates/carte.php:71
+msgid "Scan this QR code with the PégaseLab app to add the trail to your device."
+msgstr ""
+
+#: templates/carte.php:72
+msgid "QR code of the trail for the PégaseLab app"
+msgstr ""
+
+#: templates/carte.php:80
+msgid "Code"
+msgstr ""
+
+#. translators: %s: author of the trail
+#: blocks/carte/editor.js:40
+#, js-format
+msgid "Author: %s"
+msgstr ""
+
+#. translators: %s: school levels of the trail
+#: blocks/carte/editor.js:43
+#, js-format
+msgid "Levels: %s"
+msgstr ""
+
+#: blocks/carte/editor.js:59
+msgid "Choose"
+msgstr ""
+
+#: blocks/carte/editor.js:113
+msgid "No trail in the catalogue matches this search."
+msgstr ""
+
+#. translators: %d: number of trails found
+#: blocks/carte/editor.js:114
+#, js-format
+msgid "%d trail found"
+msgid_plural "%d trails found"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/carte/editor.js:118
+msgid "Search the PégaseLab catalogue, or enter the code of a trail. Only trails published in the catalogue can be embedded."
+msgstr ""
+
+#: blocks/carte/editor.js:125
+msgid "Search the catalogue"
+msgstr ""
+
+#: blocks/carte/editor.js:125
+msgid "Name, author, keyword or code of the trail"
+msgstr ""
+
+#: blocks/carte/editor.js:126
+msgid "Search"
+msgstr ""
+
+#: blocks/carte/editor.js:131
+msgid "Or enter the code of the trail"
+msgstr ""
+
+#: blocks/carte/editor.js:132
+msgid "Use this code"
+msgstr ""
+
+#: blocks/carte/editor.js:139
+msgid "More trails"
+msgstr ""
+
+#: blocks/carte/editor.js:141
+msgid "Cancel"
+msgstr ""
+
+#: blocks/carte/editor.js:166
+#: blocks/carte/editor.js:175
+msgid "Change trail"
+msgstr ""
+
+#: blocks/carte/editor.js:173
+msgid "Trail"
+msgstr ""
+
+#: blocks/carte/editor.js:174
+msgid "Trail code"
+msgstr ""
+
+#: blocks/carte/editor.js:180
+msgid "Show the “Play” button"
+msgstr ""
+
+#: blocks/carte/editor.js:185
+msgid "Default (settings)"
+msgstr ""
+
+#: blocks/carte/editor.js:194
+msgid "0: default height (settings)."
+msgstr ""
+
+#: blocks/carte/block.json
+msgctxt "block title"
+msgid "PégaseLab trail"
+msgstr ""
+
+#: blocks/carte/block.json
+msgctxt "block description"
+msgid "Card of a trail from the PégaseLab catalogue, that visitors can play without leaving the page."
+msgstr ""
+
+#: blocks/carte/block.json
+msgctxt "block keyword"
+msgid "pegaselab"
+msgstr ""
+
+#: blocks/carte/block.json
+msgctxt "block keyword"
+msgid "trail"
+msgstr ""
+
+#: blocks/carte/block.json
+msgctxt "block keyword"
+msgid "escape game"
+msgstr ""

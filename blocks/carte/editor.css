@@ -1,0 +1,88 @@
+/* Bloc « Parcours PégaseLab » dans l'éditeur : recherche dans le catalogue */
+.pegaselab-bloc .components-placeholder__fieldset {
+	display: block;
+}
+
+.pegaselab-bloc__recherche {
+	width: 100%;
+}
+
+.pegaselab-bloc__formulaire {
+	display: flex;
+	align-items: flex-end;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.pegaselab-bloc__formulaire .components-base-control {
+	flex: 1;
+}
+
+.pegaselab-bloc__formulaire .components-base-control__field {
+	margin-bottom: 0;
+}
+
+.pegaselab-bloc__liste {
+	margin: 0 0 12px;
+	padding: 0;
+	list-style: none;
+}
+
+.pegaselab-bloc__parcours {
+	display: flex;
+	gap: 12px;
+	padding: 12px 0;
+	border-top: 1px solid #ddd;
+}
+
+.pegaselab-bloc__media {
+	flex: none;
+	width: 80px;
+	height: 80px;
+	overflow: hidden;
+	border-radius: 6px;
+	background: #e6f3f6;
+}
+
+.pegaselab-bloc__media img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.pegaselab-bloc__corps {
+	flex: 1;
+	min-width: 0;
+}
+
+.pegaselab-bloc__corps p {
+	margin: 0 0 4px;
+}
+
+.pegaselab-bloc__type {
+	color: #006b80;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: .03em;
+	text-transform: uppercase;
+}
+
+.pegaselab-bloc__nom {
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.pegaselab-bloc__details,
+.pegaselab-bloc__description {
+	color: #555;
+	font-size: 13px;
+}
+
+.pegaselab-bloc__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 12px;
+	margin-top: 6px;
+}
