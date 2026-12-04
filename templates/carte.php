@@ -20,6 +20,8 @@ if (!defined('ABSPATH')) {
 	exit;
 }
 
+// phpcs:disable WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound -- variables locales : le gabarit est inclus dans Pegaselab_Carte::inclure()
+
 $nom = (string) ($fiche['nom'] ?? '');
 $liens = is_array($fiche['liens'] ?? null) ? $fiche['liens'] : [];
 $image = $carte->afficher('image') ? $carte->image($fiche['image'] ?? '') : '';

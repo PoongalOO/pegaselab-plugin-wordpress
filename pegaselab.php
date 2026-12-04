@@ -60,7 +60,8 @@ add_filter('plugin_action_links_' . plugin_basename(__FILE__), ['Pegaselab_Regla
  * Traductions, feuille de style et scripts de la carte, raccourci [pegase] et bloc
  */
 function pegaselab_init() {
-	load_plugin_textdomain('pegaselab', false, dirname(plugin_basename(PEGASELAB_FICHIER)) . '/languages');
+	// traduction française livrée avec le plugin (languages/), utile tant que translate.wordpress.org ne la fournit pas
+	load_plugin_textdomain('pegaselab', false, dirname(plugin_basename(PEGASELAB_FICHIER)) . '/languages'); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound
 
 	wp_register_style('pegaselab', plugins_url('assets/css/pegaselab.css', PEGASELAB_FICHIER), [], PEGASELAB_VERSION);
 	wp_register_script('pegaselab', plugins_url('assets/js/pegaselab.js', PEGASELAB_FICHIER), [], PEGASELAB_VERSION, true);

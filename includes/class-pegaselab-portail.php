@@ -147,10 +147,9 @@ class Pegaselab_Portail {
 		if (!$infos || ($infos['mime'] ?? '') !== $extensions[$extension] || !wp_mkdir_p($dossier)) {
 			return '';
 		}
-		// écriture dans un fichier temporaire puis renommage : jamais d'image à moitié écrite
-		$temporaire = $fichier . '.' . wp_generate_password(8, false) . '.tmp';
-		if (file_put_contents($temporaire, $contenu) === false || !rename($temporaire, $fichier)) {
-			wp_delete_file($temporaire);
+		// écriture verrouillée ; un fichier incomplet est supprimé
+		if (file_put_contents($fichier, $contenu, LOCK_EX) !== strlen($contenu)) {
+			wp_delete_file($fichier);
 
 			return '';
 		}

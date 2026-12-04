@@ -8,22 +8,31 @@ if (!defined('WP_UNINSTALL_PLUGIN')) {
 	exit;
 }
 
-delete_option('pegaselab_reglages');
+/**
+ * Supprime les données du plugin
+ */
+function pegaselab_desinstaller() {
+	global $wpdb, $wp_filesystem;
 
-global $wpdb;
-$wpdb->query($wpdb->prepare(
-	"DELETE FROM {$wpdb->options} WHERE option_name LIKE %s OR option_name LIKE %s",
-	$wpdb->esc_like('_transient_pegaselab_') . '%',
-	$wpdb->esc_like('_transient_timeout_pegaselab_') . '%'
-));
+	delete_option('pegaselab_reglages');
 
-$dossiers = wp_upload_dir(null, false);
-$dossier = trailingslashit($dossiers['basedir']) . 'pegaselab';
-if (is_dir($dossier)) {
-	foreach ((array) glob($dossier . '/*') as $fichier) {
-		if (is_file($fichier)) {
-			wp_delete_file($fichier);
+	// fiches en cache : transients pegaselab_fiche_<md5>, sans liste à parcourir
+	// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- suppression ponctuelle à la désinstallation
+	$wpdb->query($wpdb->prepare(
+		"DELETE FROM {$wpdb->options} WHERE option_name LIKE %s OR option_name LIKE %s",
+		$wpdb->esc_like('_transient_pegaselab_') . '%',
+		$wpdb->esc_like('_transient_timeout_pegaselab_') . '%'
+	));
+
+	// copies des images
+	$dossiers = wp_upload_dir(null, false);
+	$dossier = trailingslashit($dossiers['basedir']) . 'pegaselab';
+	if (is_dir($dossier)) {
+		require_once ABSPATH . 'wp-admin/includes/file.php';
+		if (WP_Filesystem() && $wp_filesystem) {
+			$wp_filesystem->rmdir($dossier, true);
 		}
 	}
-	@rmdir($dossier);
 }
+
+pegaselab_desinstaller();
