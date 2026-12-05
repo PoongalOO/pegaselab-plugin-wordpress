@@ -5,7 +5,7 @@
 	"version": "1.0.0",
 	"title": "PégaseLab trail",
 	"category": "embed",
-	"description": "Card of a trail from the PégaseLab catalogue, that visitors can play without leaving the page.",
+	"description": "Card of a PégaseLab trail, that visitors can play without leaving the page.",
 	"keywords": [ "pegaselab", "trail", "escape game" ],
 	"textdomain": "pegaselab",
 	"attributes": {

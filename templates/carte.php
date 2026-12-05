@@ -1,6 +1,7 @@
 <?php
 /**
- * Carte d'un parcours du catalogue PégaseLab.
+ * Carte d'un parcours PégaseLab intégrable. Le lien « Voir au catalogue » n'apparaît que pour un parcours au
+ * catalogue.
  *
  * Pour la personnaliser : copier ce fichier dans le thème, sous pegaselab/carte.php, et le modifier.
  *

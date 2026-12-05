@@ -115,7 +115,7 @@ class Pegaselab_Carte {
 		}
 		$messages = [
 			'code' => __('Invalid trail code: letters, digits, hyphen and underscore only, for example code="27xwn".', 'pegaselab'),
-			'absent' => __('This trail is not in the PégaseLab catalogue: unknown code, or trail removed from the catalogue. Only trails published in the catalogue can be embedded.', 'pegaselab'),
+			'absent' => __('This trail cannot be embedded: unknown code, trail offline, or its author no longer allows embedding. An online trail can be embedded if it is in the PégaseLab catalogue, or if its author ticked “Intégration web” (web embedding) in the “Diffusion” tab.', 'pegaselab'),
 			'reseau' => __('The PégaseLab portal is not responding at the moment. The card will appear as soon as it is reachable again.', 'pegaselab'),
 		];
 

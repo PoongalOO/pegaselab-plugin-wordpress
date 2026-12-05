@@ -1,7 +1,8 @@
 # PégaseLab pour WordPress
 
-Ce plugin affiche, dans un article ou une page WordPress, la carte d'un parcours publié au catalogue
-[PégaseLab](https://pegaselab.org). Les visiteurs peuvent y jouer sans quitter le site.
+Ce plugin affiche, dans un article ou une page WordPress, la carte d'un parcours [PégaseLab](https://pegaselab.org) :
+un parcours publié au catalogue, ou un parcours dont l'auteur a choisi l'intégration web. Les visiteurs peuvent y jouer
+sans quitter le site.
 
 ```
 [pegase code="27xwn"]
@@ -44,10 +45,14 @@ Il fonctionne partout où WordPress traite les raccourcis : éditeur classique, 
 | `[pegase code="27xwn" hauteur="700"]` | Hauteur de départ du jeu, en pixels (de 300 à 2000) |
 
 Le code d'un parcours figure sur sa fiche dans le catalogue PégaseLab. Le bouton « Intégrer » de la fiche donne aussi le
-raccourci à copier.
+raccourci à copier. Pour un parcours qui n'est pas au catalogue, son auteur trouve le raccourci dans l'onglet
+**Diffusion** de l'éditeur, une fois la case **« Intégration web »** cochée ; la recherche du bloc, elle, ne montre que
+les parcours du catalogue.
 
-**Seuls les parcours publiés au catalogue PégaseLab peuvent être intégrés.** Un parcours inconnu ou retiré du
-catalogue n'est pas affiché :
+**Quels parcours peut-on intégrer ?** Un parcours en ligne, si son auteur l'a mis **au catalogue** ou a coché
+**« Intégration web »** dans l'onglet Diffusion : jeu de piste, escape game, ExpressLab, visite guidée, et les parcours
+des extensions qui le proposent (codes `ext-…`, comme Escape Place ou Diaporama). L'intégration est libre et gratuite.
+Un parcours inconnu, hors ligne, ou dont l'auteur ne propose plus l'intégration n'est pas affiché :
 - les visiteurs voient « Ce parcours n'est pas disponible pour l'instant » ;
 - les personnes qui peuvent modifier les contenus voient aussi la raison.
 
@@ -61,7 +66,8 @@ Dans **Réglages > PégaseLab**, on règle :
 - l'adresse du portail ;
 - le mode de jeu par défaut et la hauteur du jeu ;
 - la couleur principale, la couleur du texte des boutons et l'arrondi des angles ;
-- les éléments affichés : image, description, auteur, niveaux, disciplines, licence, QR code et lien vers le catalogue.
+- les éléments affichés : image, description, auteur, niveaux, disciplines, licence, QR code et lien vers le catalogue
+  (seulement pour un parcours au catalogue).
 
 ### 2. Les variables CSS
 
@@ -137,7 +143,7 @@ qu'envoie le jeu. Sans script, ce lien ouvre simplement le jeu dans un nouvel on
 - **Constantes à définir dans `wp-config.php`, si besoin :**
   - `PEGASELAB_PORTAIL` : portail par défaut ;
   - `PEGASELAB_CACHE` : durée de cache d'une fiche, en secondes (3600 par défaut) ;
-  - `PEGASELAB_CACHE_ABSENT` : durée de cache d'un parcours absent du catalogue (300 par défaut).
+  - `PEGASELAB_CACHE_ABSENT` : durée de cache d'un parcours absent, c'est-à-dire non intégrable (300 par défaut).
 - **À la désinstallation,** le plugin supprime ses réglages, les fiches en cache et les copies des images. Les contenus
   gardent leurs raccourcis et leurs blocs, qui ne s'affichent plus.
 

@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-04T07:35:22+00:00\n"
-"Project-Id-Version: PégaseLab 1.0.0\n"
+"POT-Creation-Date: 2026-12-04T20:47:17+00:00\n"
+"Project-Id-Version: PégaseLab 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pegaselab\n"
 "X-Domain: pegaselab\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -29,7 +29,7 @@ msgstr ""
 
 #. Description of the plugin
 #: pegaselab.php:5
-msgid "Shows the card of a PégaseLab catalogue trail in your posts and pages, and lets visitors play it without leaving your site. Shortcode [pegase code=\"27xwn\"] and a block for the block editor."
+msgid "Shows the card of a PégaseLab trail in your posts and pages, and lets visitors play it without leaving your site. Shortcode [pegase code=\"27xwn\"] and a block for the block editor."
 msgstr ""
 
 #. Author of the plugin
@@ -46,7 +46,7 @@ msgid "Invalid trail code: letters, digits, hyphen and underscore only, for exam
 msgstr ""
 
 #: includes/class-pegaselab-carte.php:118
-msgid "This trail is not in the PégaseLab catalogue: unknown code, or trail removed from the catalogue. Only trails published in the catalogue can be embedded."
+msgid "This trail cannot be embedded: unknown code, trail offline, or its author no longer allows embedding. An online trail can be embedded if it is in the PégaseLab catalogue, or if its author ticked “Intégration web” (web embedding) in the “Diffusion” tab."
 msgstr ""
 
 #: includes/class-pegaselab-carte.php:119
@@ -309,7 +309,7 @@ msgstr ""
 #. translators: 1: shortcode example, 2: block name
 #: includes/class-pegaselab-reglages.php:183
 #, php-format
-msgid "In a post or a page, the shortcode %1$s or the %2$s block shows the card of a trail from the PégaseLab catalogue."
+msgid "In a post or a page, the shortcode %1$s or the %2$s block shows the card of a PégaseLab trail: a trail from the catalogue, or a trail whose author chose web embedding."
 msgstr ""
 
 #: includes/class-pegaselab-reglages.php:185
@@ -384,36 +384,36 @@ msgstr ""
 msgid "To go further: redefine the CSS variables of the card (%1$s) in your theme, or copy the plugin template templates/carte.php to %2$s in your theme and edit it."
 msgstr ""
 
-#: templates/carte.php:44
+#: templates/carte.php:47
 msgid "Levels:"
 msgstr ""
 
-#: templates/carte.php:47
+#: templates/carte.php:50
 msgid "Author:"
 msgstr ""
 
-#: templates/carte.php:61
+#: templates/carte.php:64
 msgid "Close the game"
 msgstr ""
 
-#: templates/carte.php:64
+#: templates/carte.php:67
 #: blocks/carte/editor.js:61
 msgid "See in the catalogue"
 msgstr ""
 
-#: templates/carte.php:70
+#: templates/carte.php:73
 msgid "Open in the PégaseLab app"
 msgstr ""
 
-#: templates/carte.php:71
+#: templates/carte.php:74
 msgid "Scan this QR code with the PégaseLab app to add the trail to your device."
 msgstr ""
 
-#: templates/carte.php:72
+#: templates/carte.php:75
 msgid "QR code of the trail for the PégaseLab app"
 msgstr ""
 
-#: templates/carte.php:80
+#: templates/carte.php:83
 msgid "Code"
 msgstr ""
 
@@ -446,7 +446,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: blocks/carte/editor.js:118
-msgid "Search the PégaseLab catalogue, or enter the code of a trail. Only trails published in the catalogue can be embedded."
+msgid "Search the PégaseLab catalogue, or enter the code of a trail. A trail outside the catalogue can be embedded if its author chose web embedding: ask the author for its code."
 msgstr ""
 
 #: blocks/carte/editor.js:125
@@ -509,7 +509,7 @@ msgstr ""
 
 #: blocks/carte/block.json
 msgctxt "block description"
-msgid "Card of a trail from the PégaseLab catalogue, that visitors can play without leaving the page."
+msgid "Card of a PégaseLab trail, that visitors can play without leaving the page."
 msgstr ""
 
 #: blocks/carte/block.json

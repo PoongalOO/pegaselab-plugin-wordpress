@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       PégaseLab
  * Plugin URI:        https://github.com/PoongalOO/pegaselab-plugin-wordpress
- * Description:       Shows the card of a PégaseLab catalogue trail in your posts and pages, and lets visitors play it without leaving your site. Shortcode [pegase code="27xwn"] and a block for the block editor.
- * Version:           1.0.0
+ * Description:       Shows the card of a PégaseLab trail in your posts and pages, and lets visitors play it without leaving your site. Shortcode [pegase code="27xwn"] and a block for the block editor.
+ * Version:           1.0.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Poongaloo
@@ -26,7 +26,7 @@ if (!defined('ABSPATH')) {
 	exit;
 }
 
-define('PEGASELAB_VERSION', '1.0.0');
+define('PEGASELAB_VERSION', '1.0.1');
 define('PEGASELAB_FICHIER', __FILE__);
 define('PEGASELAB_DOSSIER', plugin_dir_path(__FILE__));
 
@@ -40,7 +40,7 @@ if (!defined('PEGASELAB_CACHE')) {
 	define('PEGASELAB_CACHE', HOUR_IN_SECONDS);
 }
 
-/** Durée de cache d'une réponse « parcours absent du catalogue », en secondes */
+/** Durée de cache d'une réponse « parcours absent » (non intégrable), en secondes */
 if (!defined('PEGASELAB_CACHE_ABSENT')) {
 	define('PEGASELAB_CACHE_ABSENT', 5 * MINUTE_IN_SECONDS);
 }
