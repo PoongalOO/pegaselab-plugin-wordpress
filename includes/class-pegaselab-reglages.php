@@ -180,7 +180,7 @@ class Pegaselab_Reglages {
 				<?php
 				printf(
 					/* translators: 1: shortcode example, 2: block name */
-					esc_html__('In a post or a page, the shortcode %1$s or the %2$s block shows the card of a trail from the PégaseLab catalogue.', 'pegaselab'),
+					esc_html__('In a post or a page, the shortcode %1$s or the %2$s block shows the card of a PégaseLab trail: a trail from the catalogue, or a trail whose author chose web embedding.', 'pegaselab'),
 					'<code>[pegase code="27xwn"]</code>',
 					'<strong>' . esc_html__('PégaseLab trail', 'pegaselab') . '</strong>'
 				);

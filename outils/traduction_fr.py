@@ -18,12 +18,12 @@ RACINE = Path(__file__).resolve().parent.parent
 FR = {
     ('', 'PégaseLab'): 'PégaseLab',
     ('', 'https://github.com/PoongalOO/pegaselab-plugin-wordpress'): 'https://github.com/PoongalOO/pegaselab-plugin-wordpress',
-    ('', 'Shows the card of a PégaseLab catalogue trail in your posts and pages, and lets visitors play it without leaving your site. Shortcode [pegase code="27xwn"] and a block for the block editor.'):
-        'Affiche dans vos articles et vos pages la carte d’un parcours du catalogue PégaseLab, et permet à vos visiteurs d’y jouer sans quitter votre site. Raccourci [pegase code="27xwn"] et bloc pour l’éditeur de blocs.',
+    ('', 'Shows the card of a PégaseLab trail in your posts and pages, and lets visitors play it without leaving your site. Shortcode [pegase code="27xwn"] and a block for the block editor.'):
+        'Affiche dans vos articles et vos pages la carte d’un parcours PégaseLab, et permet à vos visiteurs d’y jouer sans quitter votre site. Raccourci [pegase code="27xwn"] et bloc pour l’éditeur de blocs.',
     ('', 'Poongaloo'): 'Poongaloo',
     ('block title', 'PégaseLab trail'): 'Parcours PégaseLab',
-    ('block description', 'Card of a trail from the PégaseLab catalogue, that visitors can play without leaving the page.'):
-        'Carte d’un parcours du catalogue PégaseLab, auquel les visiteurs peuvent jouer sans quitter la page.',
+    ('block description', 'Card of a PégaseLab trail, that visitors can play without leaving the page.'):
+        'Carte d’un parcours PégaseLab, auquel les visiteurs peuvent jouer sans quitter la page.',
     ('block keyword', 'pegaselab'): 'pegaselab',
     ('block keyword', 'trail'): 'parcours',
     ('block keyword', 'escape game'): 'escape game',
@@ -44,8 +44,8 @@ FR = {
     ('', 'Licence'): 'Licence',
     ('', 'QR code to open the trail in the PégaseLab app'): 'QR code pour ouvrir le parcours dans l’application PégaseLab',
     ('', '“See in the catalogue” link'): 'Lien « Voir au catalogue »',
-    ('', 'In a post or a page, the shortcode %1$s or the %2$s block shows the card of a trail from the PégaseLab catalogue.'):
-        'Dans un article ou une page, le raccourci %1$s ou le bloc %2$s affiche la carte d’un parcours du catalogue PégaseLab.',
+    ('', 'In a post or a page, the shortcode %1$s or the %2$s block shows the card of a PégaseLab trail: a trail from the catalogue, or a trail whose author chose web embedding.'):
+        'Dans un article ou une page, le raccourci %1$s ou le bloc %2$s affiche la carte d’un parcours PégaseLab : un parcours du catalogue, ou un parcours dont l’auteur a choisi l’intégration web.',
     ('', 'PégaseLab trail'): 'Parcours PégaseLab',
     ('', 'Optional settings:'): 'Paramètres facultatifs :',
     ('', 'Portal'): 'Portail',
@@ -67,8 +67,8 @@ FR = {
     ('', 'This trail is not available at the moment.'): 'Ce parcours n’est pas disponible pour l’instant.',
     ('', 'Invalid trail code: letters, digits, hyphen and underscore only, for example code="27xwn".'):
         'Code de parcours invalide : lettres, chiffres, tiret et souligné seulement, par exemple code="27xwn".',
-    ('', 'This trail is not in the PégaseLab catalogue: unknown code, or trail removed from the catalogue. Only trails published in the catalogue can be embedded.'):
-        'Ce parcours n’est pas au catalogue PégaseLab : code inconnu, ou parcours retiré du catalogue. Seuls les parcours publiés au catalogue peuvent être intégrés.',
+    ('', 'This trail cannot be embedded: unknown code, trail offline, or its author no longer allows embedding. An online trail can be embedded if it is in the PégaseLab catalogue, or if its author ticked “Intégration web” (web embedding) in the “Diffusion” tab.'):
+        'Ce parcours ne peut pas être intégré : code inconnu, parcours hors ligne, ou son auteur ne propose plus de l’intégrer. Un parcours en ligne est intégrable s’il est au catalogue PégaseLab, ou si son auteur a coché « Intégration web » dans l’onglet Diffusion.',
     ('', 'The PégaseLab portal is not responding at the moment. The card will appear as soon as it is reachable again.'):
         'Le portail PégaseLab ne répond pas pour l’instant. La carte apparaîtra dès qu’il sera de nouveau joignable.',
     ('', 'PégaseLab trail “%s” not displayed.'): 'Parcours PégaseLab « %s » non affiché.',
@@ -131,8 +131,8 @@ FR = {
     ('', 'Choose'): 'Choisir',
     ('', 'No trail in the catalogue matches this search.'): 'Aucun parcours du catalogue ne correspond à cette recherche.',
     ('', '%d trail found'): ('%d parcours trouvé', '%d parcours trouvés'),
-    ('', 'Search the PégaseLab catalogue, or enter the code of a trail. Only trails published in the catalogue can be embedded.'):
-        'Cherchez dans le catalogue PégaseLab, ou indiquez le code d’un parcours. Seuls les parcours publiés au catalogue peuvent être intégrés.',
+    ('', 'Search the PégaseLab catalogue, or enter the code of a trail. A trail outside the catalogue can be embedded if its author chose web embedding: ask the author for its code.'):
+        'Cherchez dans le catalogue PégaseLab, ou indiquez le code d’un parcours. Un parcours hors catalogue est intégrable si son auteur a choisi l’intégration web : demandez-lui son code.',
     ('', 'Search the catalogue'): 'Chercher dans le catalogue',
     ('', 'Name, author, keyword or code of the trail'): 'Nom, auteur, mot-clé ou code du parcours',
     ('', 'Search'): 'Chercher',

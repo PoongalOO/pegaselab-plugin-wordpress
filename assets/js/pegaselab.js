@@ -1,5 +1,5 @@
 /*
- * Plugin PégaseLab pour WordPress : jeu d'un parcours du catalogue dans l'article.
+ * Plugin PégaseLab pour WordPress : jeu d'un parcours PégaseLab dans l'article.
  * Même script que le plugin SPIP PégaseLab.
  *
  * Bouton [data-pegaselab-jouer] de la carte (templates/carte.php) :

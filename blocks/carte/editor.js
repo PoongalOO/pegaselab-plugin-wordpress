@@ -115,7 +115,7 @@
 
 		return el(
 			c.Placeholder,
-			{ icon: icone, label: __( 'PégaseLab trail', 'pegaselab' ), instructions: __( 'Search the PégaseLab catalogue, or enter the code of a trail. Only trails published in the catalogue can be embedded.', 'pegaselab' ), className: 'pegaselab-bloc' },
+			{ icon: icone, label: __( 'PégaseLab trail', 'pegaselab' ), instructions: __( 'Search the PégaseLab catalogue, or enter the code of a trail. A trail outside the catalogue can be embedded if its author chose web embedding: ask the author for its code.', 'pegaselab' ), className: 'pegaselab-bloc' },
 			el(
 				'div',
 				{ className: 'pegaselab-bloc__recherche' },

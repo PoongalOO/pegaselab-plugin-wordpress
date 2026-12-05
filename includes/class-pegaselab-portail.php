@@ -35,7 +35,8 @@ class Pegaselab_Portail {
 	}
 
 	/**
-	 * Fiche d'un parcours du catalogue (format v1), ou ['erreur' => 'code'|'absent'|'reseau']
+	 * Fiche d'un parcours intégrable, au catalogue ou en intégration web (format v1), ou
+	 * ['erreur' => 'code'|'absent'|'reseau']
 	 *
 	 * @param mixed $code
 	 * @return array<string, mixed>
